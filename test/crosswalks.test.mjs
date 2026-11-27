@@ -123,7 +123,7 @@ test("committed crosswalk outputs match the active registry", () => {
   for (const item of crosswalks.comparisons) {
     assert.ok(active.has(item.sourceId), item.sourceId);
     assert.ok(active.has(item.targetId), item.targetId);
-    assert.match(item.canonicalUrl, /^https:\/\/presencis\.com\/comparisons\/[a-z0-9-]+\/$/);
+    assert.match(item.canonicalUrl, /^https:\/\/presencis\.com\/regulations\/comparisons\/[a-z0-9-]+\/$/);
   }
   for (const item of crosswalks.sectorCooccurrence) {
     assert.ok(active.has(item.sourceId));

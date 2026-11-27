@@ -6,7 +6,7 @@
       "targetId": "appi",
       "title": "CCPA/CPRA vs Japan APPI — Complete Comparison",
       "summary": "Side-by-side comparison of the California Consumer Privacy Act (as amended by CPRA) and Japan's Act on the Protection of Personal Information: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/ccpa-vs-appi/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/ccpa-vs-appi/"
     },
     {
       "id": "ccpa-vs-hipaa",
@@ -14,7 +14,7 @@
       "targetId": "hipaa",
       "title": "CCPA/CPRA vs HIPAA — Complete Comparison",
       "summary": "Side-by-side comparison of the California Consumer Privacy Act (as amended by CPRA) and the Health Insurance Portability and Accountability Act: scope, requirements, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/ccpa-vs-hipaa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/ccpa-vs-hipaa/"
     },
     {
       "id": "ccpa-vs-lgpd",
@@ -22,7 +22,7 @@
       "targetId": "lgpd",
       "title": "CCPA/CPRA vs Brazil LGPD — Complete Comparison",
       "summary": "Side-by-side comparison of the California Consumer Privacy Act (as amended by CPRA) and Brazil's Lei Geral de Protecao de Dados: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/ccpa-vs-lgpd/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/ccpa-vs-lgpd/"
     },
     {
       "id": "ccpa-vs-pipa",
@@ -30,7 +30,7 @@
       "targetId": "pipa",
       "title": "CCPA/CPRA vs South Korea PIPA — Complete Comparison",
       "summary": "Side-by-side comparison of the California Consumer Privacy Act (as amended by CPRA) and South Korea's Personal Information Protection Act: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/ccpa-vs-pipa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/ccpa-vs-pipa/"
     },
     {
       "id": "ccpa-vs-pipeda",
@@ -38,7 +38,7 @@
       "targetId": "pipeda",
       "title": "CCPA/CPRA vs Canada PIPEDA — Complete Comparison",
       "summary": "Side-by-side comparison of the California Consumer Privacy Act (as amended by CPRA) and Canada's Personal Information Protection and Electronic Documents Act: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/ccpa-vs-pipeda/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/ccpa-vs-pipeda/"
     },
     {
       "id": "cfpb-ecoa-vs-eu-ai-act",
@@ -46,7 +46,7 @@
       "targetId": "eu-ai-act",
       "title": "CFPB ECOA/Reg B vs EU AI Act — Complete Comparison",
       "summary": "Side-by-side comparison of US Equal Credit Opportunity Act enforcement (CFPB) and the EU AI Act: anti-discrimination in lending versus AI system regulation.",
-      "canonicalUrl": "https://presencis.com/comparisons/cfpb-ecoa-vs-eu-ai-act/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/cfpb-ecoa-vs-eu-ai-act/"
     },
     {
       "id": "cra-vs-nis2",
@@ -54,7 +54,7 @@
       "targetId": "nis2",
       "title": "CRA vs NIS2 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of the Cyber Resilience Act (CRA) and the NIS2 Directive: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/cra-vs-nis2/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/cra-vs-nis2/"
     },
     {
       "id": "cra-vs-nist-csf",
@@ -62,7 +62,7 @@
       "targetId": "nist-csf",
       "title": "EU Cyber Resilience Act vs NIST CSF 2.0 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU Cyber Resilience Act and NIST CSF 2.0: product cybersecurity regulation versus organisational cybersecurity framework.",
-      "canonicalUrl": "https://presencis.com/comparisons/cra-vs-nist-csf/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/cra-vs-nist-csf/"
     },
     {
       "id": "csrd-vs-sfdr",
@@ -70,7 +70,7 @@
       "targetId": "sfdr",
       "title": "CSRD vs SFDR — Complete Comparison",
       "summary": "Side-by-side comparison of the Corporate Sustainability Reporting Directive and Sustainable Finance Disclosure Regulation: corporate sustainability reporting versus financial product sustainability disclosure.",
-      "canonicalUrl": "https://presencis.com/comparisons/csrd-vs-sfdr/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/csrd-vs-sfdr/"
     },
     {
       "id": "cyber-essentials-vs-iso-27001",
@@ -78,7 +78,7 @@
       "targetId": "iso-27001",
       "title": "Cyber Essentials vs ISO 27001 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of Cyber Essentials and ISO 27001: scope, requirements, costs, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/cyber-essentials-vs-iso-27001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/cyber-essentials-vs-iso-27001/"
     },
     {
       "id": "dcb0129-vs-dcb0160",
@@ -86,7 +86,7 @@
       "targetId": "dcb0160",
       "title": "DCB0129 vs DCB0160 — Complete Comparison",
       "summary": "Side-by-side comparison of NHS DCB0129 (manufacturer standard) and DCB0160 (deployer standard): dual-responsibility clinical risk management for health IT.",
-      "canonicalUrl": "https://presencis.com/comparisons/dcb0129-vs-dcb0160/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dcb0129-vs-dcb0160/"
     },
     {
       "id": "dora-vs-apra-cps234",
@@ -94,7 +94,7 @@
       "targetId": "apra-cps234",
       "title": "DORA vs APRA CPS 234 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU DORA and Australia's APRA CPS 234 Information Security prudential standard: digital resilience requirements across jurisdictions.",
-      "canonicalUrl": "https://presencis.com/comparisons/dora-vs-apra-cps234/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dora-vs-apra-cps234/"
     },
     {
       "id": "dora-vs-iso-27001",
@@ -102,7 +102,7 @@
       "targetId": "iso-27001",
       "title": "DORA vs ISO 27001 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU DORA and ISO 27001: financial sector digital resilience regulation versus international information security management standard.",
-      "canonicalUrl": "https://presencis.com/comparisons/dora-vs-iso-27001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dora-vs-iso-27001/"
     },
     {
       "id": "dora-vs-mas-trm",
@@ -110,7 +110,7 @@
       "targetId": "mas-trm",
       "title": "DORA vs MAS TRM Guidelines — Complete Comparison",
       "summary": "Side-by-side comparison of the EU DORA and Singapore MAS Technology Risk Management Guidelines: digital resilience requirements for financial institutions.",
-      "canonicalUrl": "https://presencis.com/comparisons/dora-vs-mas-trm/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dora-vs-mas-trm/"
     },
     {
       "id": "dora-vs-nis2",
@@ -118,7 +118,7 @@
       "targetId": "nis2",
       "title": "DORA vs NIS2 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of DORA and NIS2: scope, requirements, penalties, and compliance overlap for financial entities navigating dual obligations.",
-      "canonicalUrl": "https://presencis.com/comparisons/dora-vs-nis2/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dora-vs-nis2/"
     },
     {
       "id": "dora-vs-pra-ss1",
@@ -126,7 +126,7 @@
       "targetId": "pra-ss1",
       "title": "DORA vs UK PRA SS1/21 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU Digital Operational Resilience Act and the UK PRA Supervisory Statement SS1/21 on operational resilience: requirements, timelines, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/dora-vs-pra-ss1/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dora-vs-pra-ss1/"
     },
     {
       "id": "dora-vs-soc-2",
@@ -134,7 +134,7 @@
       "targetId": "soc-2",
       "title": "DORA vs SOC 2 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU DORA and SOC 2: binding financial resilience regulation versus trust service audit for ICT third-party providers.",
-      "canonicalUrl": "https://presencis.com/comparisons/dora-vs-soc-2/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dora-vs-soc-2/"
     },
     {
       "id": "dpdpa-vs-pdpa",
@@ -142,7 +142,7 @@
       "targetId": "pdpa",
       "title": "India DPDPA vs Singapore PDPA — Complete Comparison",
       "summary": "Side-by-side comparison of India's Digital Personal Data Protection Act 2023 and Singapore's Personal Data Protection Act: scope, requirements, penalties, and compliance overlap for South/Southeast Asian operations.",
-      "canonicalUrl": "https://presencis.com/comparisons/dpdpa-vs-pdpa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/dpdpa-vs-pdpa/"
     },
     {
       "id": "eu-ai-act-vs-ai-verify",
@@ -150,7 +150,7 @@
       "targetId": "ai-verify",
       "title": "EU AI Act vs UK AI Verify — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and the UK's AI Verify testing framework: binding regulation versus voluntary testing, and how they complement each other.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-ai-verify/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-ai-verify/"
     },
     {
       "id": "eu-ai-act-vs-algo-charter",
@@ -158,7 +158,7 @@
       "targetId": "algo-charter",
       "title": "EU AI Act vs Canadian Algorithmic Impact Assessment — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and Canada's Directive on Automated Decision-Making (Algorithmic Impact Assessment): scope, requirements, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-algo-charter/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-algo-charter/"
     },
     {
       "id": "eu-ai-act-vs-cbuae-ai",
@@ -166,7 +166,7 @@
       "targetId": "cbuae-ai",
       "title": "EU AI Act vs CBUAE AI Governance — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and the Central Bank of the UAE's AI governance framework: scope, requirements, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-cbuae-ai/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-cbuae-ai/"
     },
     {
       "id": "eu-ai-act-vs-dsa",
@@ -174,7 +174,7 @@
       "targetId": "dsa",
       "title": "EU AI Act vs Digital Services Act (DSA) — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and Digital Services Act: how AI regulation and platform regulation interact for recommendation algorithms and content moderation.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-dsa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-dsa/"
     },
     {
       "id": "eu-ai-act-vs-fda-samd",
@@ -182,7 +182,7 @@
       "targetId": "fda-samd",
       "title": "EU AI Act vs FDA SaMD Framework — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and the FDA's Software as a Medical Device framework: scope, requirements, and compliance overlap for AI-based medical software.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-fda-samd/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-fda-samd/"
     },
     {
       "id": "eu-ai-act-vs-fsc-ai",
@@ -190,7 +190,7 @@
       "targetId": "fsc-ai",
       "title": "EU AI Act vs South Korea FSC AI Guidelines — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and South Korea's Financial Services Commission AI Guidelines: scope, requirements, and compliance overlap for financial AI.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-fsc-ai/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-fsc-ai/"
     },
     {
       "id": "eu-ai-act-vs-gdpr",
@@ -198,7 +198,7 @@
       "targetId": "gdpr",
       "title": "EU AI Act vs GDPR — Complete Comparison Guide",
       "summary": "Side-by-side comparison of the EU AI Act and GDPR: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-gdpr/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-gdpr/"
     },
     {
       "id": "eu-ai-act-vs-iso-42001",
@@ -206,7 +206,7 @@
       "targetId": "iso-42001",
       "title": "EU AI Act vs ISO 42001 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of the EU AI Act and ISO 42001: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-iso-42001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-iso-42001/"
     },
     {
       "id": "eu-ai-act-vs-kor-ai-basic",
@@ -214,7 +214,7 @@
       "targetId": "kor-ai-basic",
       "title": "EU AI Act vs South Korea AI Basic Act — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and South Korea's AI Basic Act: scope, risk classification, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-kor-ai-basic/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-kor-ai-basic/"
     },
     {
       "id": "eu-ai-act-vs-machinery-regulation",
@@ -222,7 +222,7 @@
       "targetId": "machinery-regulation",
       "title": "EU AI Act vs EU Machinery Regulation — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and EU Machinery Regulation 2023/1230: how AI safety requirements interact with machinery safety for autonomous and AI-equipped machines.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-machinery-regulation/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-machinery-regulation/"
     },
     {
       "id": "eu-ai-act-vs-mdr",
@@ -230,7 +230,7 @@
       "targetId": "mdr",
       "title": "EU AI Act vs EU Medical Device Regulation (MDR) — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AI Act and EU Medical Device Regulation 2017/745: how AI-specific requirements layer onto medical device regulation.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-ai-act-vs-mdr/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-ai-act-vs-mdr/"
     },
     {
       "id": "eu-aml-package-vs-gdpr",
@@ -238,7 +238,7 @@
       "targetId": "gdpr",
       "title": "EU AML Package vs GDPR — Complete Comparison",
       "summary": "Side-by-side comparison of the EU AML Package and GDPR: where anti-money laundering obligations and data protection rights create tension and overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-aml-package-vs-gdpr/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-aml-package-vs-gdpr/"
     },
     {
       "id": "eu-aml-package-vs-uk-mlr-2017",
@@ -246,7 +246,7 @@
       "targetId": "uk-mlr-2017",
       "title": "EU AML Package vs UK MLR 2017 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU Anti-Money Laundering Package (AMLR/AMLD6) and UK Money Laundering Regulations 2017: requirements, enforcement, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/eu-aml-package-vs-uk-mlr-2017/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/eu-aml-package-vs-uk-mlr-2017/"
     },
     {
       "id": "fda-samd-vs-health-canada-samd",
@@ -254,7 +254,7 @@
       "targetId": "health-canada-samd",
       "title": "FDA SaMD vs Health Canada SaMD — Complete Comparison",
       "summary": "Side-by-side comparison of FDA and Health Canada approaches to Software as a Medical Device regulation.",
-      "canonicalUrl": "https://presencis.com/comparisons/fda-samd-vs-health-canada-samd/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/fda-samd-vs-health-canada-samd/"
     },
     {
       "id": "fda-samd-vs-pmda-samd",
@@ -262,7 +262,7 @@
       "targetId": "pmda-samd",
       "title": "FDA SaMD vs PMDA SaMD — Complete Comparison",
       "summary": "Side-by-side comparison of FDA and Japan PMDA approaches to Software as a Medical Device regulation.",
-      "canonicalUrl": "https://presencis.com/comparisons/fda-samd-vs-pmda-samd/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/fda-samd-vs-pmda-samd/"
     },
     {
       "id": "gdpr-vs-adgm-dp",
@@ -270,7 +270,7 @@
       "targetId": "adgm-dp",
       "title": "GDPR vs ADGM Data Protection Regulations — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and the Abu Dhabi Global Market Data Protection Regulations 2021: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-adgm-dp/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-adgm-dp/"
     },
     {
       "id": "gdpr-vs-appi",
@@ -278,7 +278,7 @@
       "targetId": "appi",
       "title": "GDPR vs Japan APPI — Complete Comparison Guide",
       "summary": "Side-by-side comparison of GDPR and Japan's APPI: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-appi/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-appi/"
     },
     {
       "id": "gdpr-vs-ccpa",
@@ -286,7 +286,7 @@
       "targetId": "ccpa",
       "title": "GDPR vs CCPA/CPRA — Complete Comparison Guide",
       "summary": "Side-by-side comparison of GDPR and CCPA/CPRA: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-ccpa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-ccpa/"
     },
     {
       "id": "gdpr-vs-dpdpa",
@@ -294,7 +294,7 @@
       "targetId": "dpdpa",
       "title": "GDPR vs India DPDPA 2023 — Two Models of Data Protection",
       "summary": "The EU GDPR and India's Digital Personal Data Protection Act 2023 both protect personal data but take structurally different approaches. GDPR offers six legal bases for processing, while DPDPA relies almost exclusively on consent and legitimate use. GDPR is prescriptive and rights-heavy; DPDPA is principle-based, with the operative detail set by the Digital Personal Data Protection Rules, 2025 — notified on 13 November 2025 and commencing in three tranches to 13 May 2027.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-dpdpa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-dpdpa/"
     },
     {
       "id": "gdpr-vs-fadp",
@@ -302,7 +302,7 @@
       "targetId": "fadp",
       "title": "GDPR vs Swiss FADP — Complete Comparison Guide",
       "summary": "Side-by-side comparison of GDPR and Switzerland's revised Federal Act on Data Protection (FADP/nDSG): scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-fadp/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-fadp/"
     },
     {
       "id": "gdpr-vs-il-ppl",
@@ -310,7 +310,7 @@
       "targetId": "il-ppl",
       "title": "GDPR vs Israel Protection of Privacy Law — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and Israel's Protection of Privacy Law 5741-1981: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-il-ppl/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-il-ppl/"
     },
     {
       "id": "gdpr-vs-iso-27701",
@@ -318,7 +318,7 @@
       "targetId": "iso-27701",
       "title": "GDPR vs ISO 27701 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and ISO 27701 Privacy Information Management System: regulatory requirements versus management system standards, and how they complement each other.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-iso-27701/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-iso-27701/"
     },
     {
       "id": "gdpr-vs-lgpd",
@@ -326,7 +326,7 @@
       "targetId": "lgpd",
       "title": "GDPR vs Brazil LGPD — Complete Comparison Guide",
       "summary": "Side-by-side comparison of GDPR and Brazil's LGPD: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-lgpd/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-lgpd/"
     },
     {
       "id": "gdpr-vs-nz-privacy",
@@ -334,7 +334,7 @@
       "targetId": "nz-privacy",
       "title": "GDPR vs New Zealand Privacy Act 2020 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and New Zealand's Privacy Act 2020: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-nz-privacy/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-nz-privacy/"
     },
     {
       "id": "gdpr-vs-pdpa",
@@ -342,7 +342,7 @@
       "targetId": "pdpa",
       "title": "GDPR vs Singapore PDPA — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and Singapore's Personal Data Protection Act 2012 (amended 2020): scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-pdpa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-pdpa/"
     },
     {
       "id": "gdpr-vs-pipa",
@@ -350,7 +350,7 @@
       "targetId": "pipa",
       "title": "GDPR vs South Korea PIPA — Complete Comparison Guide",
       "summary": "Side-by-side comparison of GDPR and South Korea's PIPA: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-pipa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-pipa/"
     },
     {
       "id": "gdpr-vs-pipeda",
@@ -358,7 +358,7 @@
       "targetId": "pipeda",
       "title": "GDPR vs Canada PIPEDA — Complete Comparison Guide",
       "summary": "Side-by-side comparison of GDPR and Canada's PIPEDA: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-pipeda/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-pipeda/"
     },
     {
       "id": "gdpr-vs-privacy-act-apps",
@@ -366,7 +366,7 @@
       "targetId": "privacy-act-apps",
       "title": "GDPR vs Australia Privacy Act 1988 (APPs) — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and Australia's Privacy Act 1988 with Australian Privacy Principles: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-privacy-act-apps/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-privacy-act-apps/"
     },
     {
       "id": "gdpr-vs-uk-diatf",
@@ -374,7 +374,7 @@
       "targetId": "uk-diatf",
       "title": "GDPR vs UK DIATF — Complete Comparison",
       "summary": "Side-by-side comparison of the EU GDPR and the UK Digital Identity and Attributes Trust Framework: scope, requirements, and compliance overlap for identity services.",
-      "canonicalUrl": "https://presencis.com/comparisons/gdpr-vs-uk-diatf/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/gdpr-vs-uk-diatf/"
     },
     {
       "id": "hipaa-vs-caldicott",
@@ -382,7 +382,7 @@
       "targetId": "caldicott",
       "title": "HIPAA vs Caldicott Principles — Complete Comparison",
       "summary": "Side-by-side comparison of US HIPAA and the UK Caldicott Principles: federal health privacy law versus NHS information governance framework.",
-      "canonicalUrl": "https://presencis.com/comparisons/hipaa-vs-caldicott/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/hipaa-vs-caldicott/"
     },
     {
       "id": "hipaa-vs-dspt",
@@ -390,7 +390,7 @@
       "targetId": "dspt",
       "title": "HIPAA vs NHS DSPT — Complete Comparison",
       "summary": "Side-by-side comparison of US HIPAA and the NHS Data Security and Protection Toolkit: federal health data law versus NHS information security assessment.",
-      "canonicalUrl": "https://presencis.com/comparisons/hipaa-vs-dspt/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/hipaa-vs-dspt/"
     },
     {
       "id": "hipaa-vs-gdpr",
@@ -398,7 +398,7 @@
       "targetId": "gdpr",
       "title": "HIPAA vs GDPR — Complete Comparison Guide",
       "summary": "Side-by-side comparison of HIPAA and GDPR: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/hipaa-vs-gdpr/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/hipaa-vs-gdpr/"
     },
     {
       "id": "iso-13485-vs-iso-9001",
@@ -406,7 +406,7 @@
       "targetId": "iso-9001",
       "title": "ISO 13485 vs ISO 9001 — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 13485 (medical device QMS) and ISO 9001 (general QMS): requirements, certification, and when you need each.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-13485-vs-iso-9001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-13485-vs-iso-9001/"
     },
     {
       "id": "iso-14001-vs-iso-45001",
@@ -414,7 +414,7 @@
       "targetId": "iso-45001",
       "title": "ISO 14001 vs ISO 45001 — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 14001 (Environmental Management) and ISO 45001 (Occupational Health and Safety): two management systems frequently integrated.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-14001-vs-iso-45001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-14001-vs-iso-45001/"
     },
     {
       "id": "iso-27001-vs-essential-eight",
@@ -422,7 +422,7 @@
       "targetId": "essential-eight",
       "title": "ISO 27001 vs Australia Essential Eight — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 27001 and Australia's Essential Eight: comprehensive management system versus prioritised mitigation strategies.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-27001-vs-essential-eight/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-27001-vs-essential-eight/"
     },
     {
       "id": "iso-27001-vs-iec-62443",
@@ -430,7 +430,7 @@
       "targetId": "iec-62443",
       "title": "ISO 27001 vs IEC 62443 — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 27001 and IEC 62443: information security management versus industrial automation and control system cybersecurity.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-27001-vs-iec-62443/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-27001-vs-iec-62443/"
     },
     {
       "id": "iso-27001-vs-ism",
@@ -438,7 +438,7 @@
       "targetId": "ism",
       "title": "ISO 27001 vs Australia ISM — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 27001 and the Australian Government Information Security Manual: international standard versus government security framework.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-27001-vs-ism/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-27001-vs-ism/"
     },
     {
       "id": "iso-27001-vs-nist-800-171",
@@ -446,7 +446,7 @@
       "targetId": "nist-800-171",
       "title": "ISO 27001 vs NIST SP 800-171 — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 27001 and NIST SP 800-171: international security standard versus US government CUI protection requirements.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-27001-vs-nist-800-171/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-27001-vs-nist-800-171/"
     },
     {
       "id": "iso-27001-vs-nist-csf",
@@ -454,7 +454,7 @@
       "targetId": "nist-csf",
       "title": "ISO 27001 vs NIST CSF — Complete Comparison Guide",
       "summary": "Side-by-side comparison of ISO 27001 and NIST Cybersecurity Framework: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-27001-vs-nist-csf/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-27001-vs-nist-csf/"
     },
     {
       "id": "iso-27001-vs-soc-2",
@@ -462,7 +462,7 @@
       "targetId": "soc-2",
       "title": "ISO 27001 vs SOC 2 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of ISO 27001 and SOC 2: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-27001-vs-soc-2/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-27001-vs-soc-2/"
     },
     {
       "id": "iso-42001-vs-iso-27001",
@@ -470,7 +470,7 @@
       "targetId": "iso-27001",
       "title": "ISO 42001 vs ISO 27001 — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 42001 (AI Management System) and ISO 27001 (Information Security Management System): scope, controls, certification, and integration strategy.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-42001-vs-iso-27001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-42001-vs-iso-27001/"
     },
     {
       "id": "iso-9001-vs-iso-27001",
@@ -478,7 +478,7 @@
       "targetId": "iso-27001",
       "title": "ISO 9001 vs ISO 27001 — Complete Comparison",
       "summary": "Side-by-side comparison of ISO 9001 (Quality Management) and ISO 27001 (Information Security Management): two foundational management systems frequently integrated.",
-      "canonicalUrl": "https://presencis.com/comparisons/iso-9001-vs-iso-27001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/iso-9001-vs-iso-27001/"
     },
     {
       "id": "lgpd-vs-appi",
@@ -486,7 +486,7 @@
       "targetId": "appi",
       "title": "Brazil LGPD vs Japan APPI — Complete Comparison",
       "summary": "Side-by-side comparison of Brazil's LGPD and Japan's Act on the Protection of Personal Information: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/lgpd-vs-appi/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/lgpd-vs-appi/"
     },
     {
       "id": "lgpd-vs-pipa",
@@ -494,7 +494,7 @@
       "targetId": "pipa",
       "title": "Brazil LGPD vs South Korea PIPA — Complete Comparison",
       "summary": "Side-by-side comparison of Brazil's LGPD and South Korea's Personal Information Protection Act: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/lgpd-vs-pipa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/lgpd-vs-pipa/"
     },
     {
       "id": "mdr-vs-dcb0129",
@@ -502,7 +502,7 @@
       "targetId": "dcb0129",
       "title": "EU MDR vs UK DCB0129 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU MDR and NHS England DCB0129: medical device regulation versus clinical risk management for health IT.",
-      "canonicalUrl": "https://presencis.com/comparisons/mdr-vs-dcb0129/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/mdr-vs-dcb0129/"
     },
     {
       "id": "mdr-vs-iso-13485",
@@ -510,7 +510,7 @@
       "targetId": "iso-13485",
       "title": "EU MDR vs ISO 13485 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU Medical Device Regulation 2017/745 and ISO 13485:2016 quality management system standard for medical devices.",
-      "canonicalUrl": "https://presencis.com/comparisons/mdr-vs-iso-13485/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/mdr-vs-iso-13485/"
     },
     {
       "id": "mifid2-vs-dora",
@@ -518,7 +518,7 @@
       "targetId": "dora",
       "title": "MiFID II vs DORA — Complete Comparison",
       "summary": "Side-by-side comparison of MiFID II and DORA: investment services regulation versus digital operational resilience for EU financial entities.",
-      "canonicalUrl": "https://presencis.com/comparisons/mifid2-vs-dora/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/mifid2-vs-dora/"
     },
     {
       "id": "mifid2-vs-mas-feat",
@@ -526,7 +526,7 @@
       "targetId": "mas-feat",
       "title": "MiFID II vs MAS FEAT Principles — Complete Comparison",
       "summary": "Side-by-side comparison of MiFID II and the MAS FEAT Principles: EU investment regulation versus Singapore's fairness, ethics, accountability, and transparency framework for AI in finance.",
-      "canonicalUrl": "https://presencis.com/comparisons/mifid2-vs-mas-feat/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/mifid2-vs-mas-feat/"
     },
     {
       "id": "mifid2-vs-pra-ss1",
@@ -534,7 +534,7 @@
       "targetId": "pra-ss1",
       "title": "MiFID II vs UK PRA SS1/21 — Complete Comparison",
       "summary": "Side-by-side comparison of MiFID II and UK PRA SS1/21: EU investment regulation versus UK operational resilience requirements for financial firms.",
-      "canonicalUrl": "https://presencis.com/comparisons/mifid2-vs-pra-ss1/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/mifid2-vs-pra-ss1/"
     },
     {
       "id": "nis2-vs-cyber-essentials",
@@ -542,7 +542,7 @@
       "targetId": "cyber-essentials",
       "title": "NIS2 Directive vs UK Cyber Essentials — Complete Comparison",
       "summary": "Side-by-side comparison of the EU NIS2 Directive and UK Cyber Essentials certification: comprehensive cyber regulation versus baseline security controls.",
-      "canonicalUrl": "https://presencis.com/comparisons/nis2-vs-cyber-essentials/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nis2-vs-cyber-essentials/"
     },
     {
       "id": "nis2-vs-dora",
@@ -550,7 +550,7 @@
       "targetId": "dora",
       "title": "NIS 2 vs DORA — Cybersecurity for All vs Resilience for Finance",
       "summary": "NIS 2 is the EU's horizontal cybersecurity directive applying to essential and important entities across all sectors. DORA is the sector-specific regulation for financial entities. Financial institutions must comply with both — DORA is lex specialis where it covers the same ground.",
-      "canonicalUrl": "https://presencis.com/comparisons/nis2-vs-dora/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nis2-vs-dora/"
     },
     {
       "id": "nis2-vs-essential-eight",
@@ -558,7 +558,7 @@
       "targetId": "essential-eight",
       "title": "NIS2 Directive vs Australia Essential Eight — Complete Comparison",
       "summary": "Side-by-side comparison of the EU NIS2 Directive and Australia's Essential Eight cybersecurity framework: comprehensive regulation versus prioritised mitigation strategies.",
-      "canonicalUrl": "https://presencis.com/comparisons/nis2-vs-essential-eight/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nis2-vs-essential-eight/"
     },
     {
       "id": "nis2-vs-iso-27001",
@@ -566,7 +566,7 @@
       "targetId": "iso-27001",
       "title": "NIS2 vs ISO 27001 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of the NIS2 Directive and ISO 27001: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/nis2-vs-iso-27001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nis2-vs-iso-27001/"
     },
     {
       "id": "nis2-vs-nist-csf",
@@ -574,7 +574,7 @@
       "targetId": "nist-csf",
       "title": "NIS2 Directive vs NIST CSF 2.0 — Complete Comparison",
       "summary": "Side-by-side comparison of the EU NIS2 Directive and NIST Cybersecurity Framework 2.0: binding European regulation versus voluntary US framework.",
-      "canonicalUrl": "https://presencis.com/comparisons/nis2-vs-nist-csf/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nis2-vs-nist-csf/"
     },
     {
       "id": "nist-csf-vs-essential-eight",
@@ -582,7 +582,7 @@
       "targetId": "essential-eight",
       "title": "NIST CSF 2.0 vs Australia Essential Eight — Complete Comparison",
       "summary": "Side-by-side comparison of NIST CSF 2.0 and Australia's Essential Eight: comprehensive cyber framework versus prioritised mitigation strategies.",
-      "canonicalUrl": "https://presencis.com/comparisons/nist-csf-vs-essential-eight/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nist-csf-vs-essential-eight/"
     },
     {
       "id": "nz-privacy-vs-privacy-act-apps",
@@ -590,7 +590,7 @@
       "targetId": "privacy-act-apps",
       "title": "New Zealand Privacy Act vs Australia Privacy Act (APPs) — Complete Comparison",
       "summary": "Side-by-side comparison of the New Zealand Privacy Act 2020 and Australia's Privacy Act 1988 (APPs): scope, requirements, penalties, and compliance overlap for Trans-Tasman operations.",
-      "canonicalUrl": "https://presencis.com/comparisons/nz-privacy-vs-privacy-act-apps/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/nz-privacy-vs-privacy-act-apps/"
     },
     {
       "id": "pipa-vs-appi",
@@ -598,7 +598,7 @@
       "targetId": "appi",
       "title": "South Korea PIPA vs Japan APPI — Complete Comparison",
       "summary": "Side-by-side comparison of South Korea's PIPA and Japan's APPI: scope, requirements, penalties, and compliance overlap for East Asian operations.",
-      "canonicalUrl": "https://presencis.com/comparisons/pipa-vs-appi/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/pipa-vs-appi/"
     },
     {
       "id": "pipeda-vs-appi",
@@ -606,7 +606,7 @@
       "targetId": "appi",
       "title": "Canada PIPEDA vs Japan APPI — Complete Comparison",
       "summary": "Side-by-side comparison of Canada's PIPEDA and Japan's Act on the Protection of Personal Information: scope, requirements, penalties, and compliance overlap.",
-      "canonicalUrl": "https://presencis.com/comparisons/pipeda-vs-appi/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/pipeda-vs-appi/"
     },
     {
       "id": "pra-ss1-vs-mas-feat",
@@ -614,7 +614,7 @@
       "targetId": "mas-feat",
       "title": "UK PRA SS1/21 vs MAS FEAT Principles — Complete Comparison",
       "summary": "Side-by-side comparison of UK PRA SS1/21 operational resilience requirements and Singapore's MAS FEAT principles for AI in finance.",
-      "canonicalUrl": "https://presencis.com/comparisons/pra-ss1-vs-mas-feat/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/pra-ss1-vs-mas-feat/"
     },
     {
       "id": "privacy-act-apps-vs-pdpa",
@@ -622,7 +622,7 @@
       "targetId": "pdpa",
       "title": "Australia Privacy Act (APPs) vs Singapore PDPA — Complete Comparison",
       "summary": "Side-by-side comparison of Australia's Privacy Act 1988 (APPs) and Singapore's PDPA: scope, requirements, penalties, and compliance overlap for Asia-Pacific operations.",
-      "canonicalUrl": "https://presencis.com/comparisons/privacy-act-apps-vs-pdpa/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/privacy-act-apps-vs-pdpa/"
     },
     {
       "id": "soc-2-vs-cyber-essentials",
@@ -630,7 +630,7 @@
       "targetId": "cyber-essentials",
       "title": "SOC 2 vs UK Cyber Essentials — Complete Comparison",
       "summary": "Side-by-side comparison of SOC 2 and UK Cyber Essentials: comprehensive trust service report versus baseline security certification.",
-      "canonicalUrl": "https://presencis.com/comparisons/soc-2-vs-cyber-essentials/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/soc-2-vs-cyber-essentials/"
     },
     {
       "id": "soc-2-vs-iso-27001",
@@ -638,7 +638,7 @@
       "targetId": "iso-27001",
       "title": "SOC 2 vs ISO 27001 — Complete Comparison Guide",
       "summary": "Side-by-side comparison of SOC 2 and ISO 27001: scope, requirements, costs, and compliance overlap for organisations choosing between or maintaining both.",
-      "canonicalUrl": "https://presencis.com/comparisons/soc-2-vs-iso-27001/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/soc-2-vs-iso-27001/"
     },
     {
       "id": "soc-2-vs-pci-dss",
@@ -646,7 +646,7 @@
       "targetId": "pci-dss",
       "title": "SOC 2 vs PCI DSS 4.0 — Complete Comparison",
       "summary": "Side-by-side comparison of SOC 2 and PCI DSS 4.0: trust service audit versus payment card security standard.",
-      "canonicalUrl": "https://presencis.com/comparisons/soc-2-vs-pci-dss/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/soc-2-vs-pci-dss/"
     },
     {
       "id": "sox-vs-soc-2",
@@ -654,7 +654,7 @@
       "targetId": "soc-2",
       "title": "SOX vs SOC 2 — Complete Comparison",
       "summary": "Side-by-side comparison of the Sarbanes-Oxley Act and SOC 2: financial reporting controls versus trust service criteria for service organisations.",
-      "canonicalUrl": "https://presencis.com/comparisons/sox-vs-soc-2/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/sox-vs-soc-2/"
     },
     {
       "id": "uk-procurement-act-2023-vs-eu-directive-2009-81",
@@ -662,7 +662,7 @@
       "targetId": "eu-directive-2009-81",
       "title": "UK Procurement Act 2023 vs EU Defence Directive 2009/81 — Complete Comparison",
       "summary": "Side-by-side comparison of the UK Procurement Act 2023 and the EU Defence and Security Procurement Directive for defence procurement.",
-      "canonicalUrl": "https://presencis.com/comparisons/uk-procurement-act-2023-vs-eu-directive-2009-81/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/uk-procurement-act-2023-vs-eu-directive-2009-81/"
     },
     {
       "id": "uk-procurement-act-2023-vs-uk-pn-standard",
@@ -670,7 +670,7 @@
       "targetId": "uk-pn-standard",
       "title": "UK Procurement Act 2023 vs UK Pipeline Notice Standard — Complete Comparison",
       "summary": "Side-by-side comparison of the UK Procurement Act 2023 and its pipeline notice transparency requirements.",
-      "canonicalUrl": "https://presencis.com/comparisons/uk-procurement-act-2023-vs-uk-pn-standard/"
+      "canonicalUrl": "https://presencis.com/regulations/comparisons/uk-procurement-act-2023-vs-uk-pn-standard/"
     }
   ],
   "sectorCooccurrence": [

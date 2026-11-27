@@ -256,7 +256,7 @@ export async function buildCrosswalks(options = {}) {
       targetId,
       title: fields.title,
       summary: fields.summary,
-      canonicalUrl: `https://presencis.com/comparisons/${id}/`,
+      canonicalUrl: `https://presencis.com/regulations/comparisons/${id}/`,
     });
   }
   comparisons.sort((a, b) => a.id.localeCompare(b.id));
